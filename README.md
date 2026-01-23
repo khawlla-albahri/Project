@@ -16,4 +16,4 @@ Data Structure Path: src/sportmanagementstack/
 Team members:
 1- Khawla Ahmed Ali Albahri , CYN level(3)
 2- Afnan Mohammed Ajlan , CYN level(3)
-3- Roa'a Alsharai , CYN level(3)
+3- Roua'a Alsharai , CYN level(3)
